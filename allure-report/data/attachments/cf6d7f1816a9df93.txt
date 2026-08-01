@@ -1,0 +1,8 @@
+
+ [Leave Module] Starting: TC27 - Verify Leave Navigation Bar
+ Attempting login with: Admin
+ Username field found
+ Credentials filled
+ Login button clicked
+ Login successful!
+[Leave] Test Passed: TC27 - Verify Leave Navigation Bar

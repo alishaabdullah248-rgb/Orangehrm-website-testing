@@ -1,0 +1,4 @@
+Failed to take element screenshot: locator.waitFor: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator('.orangehrm-records-found').first() to be visible
+

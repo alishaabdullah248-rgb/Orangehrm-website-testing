@@ -1,0 +1,8 @@
+
+ [Admin Module] Starting: TC07 - Verify User Role Filter Visible
+ Attempting login with: Admin
+ Username field found
+ Credentials filled
+ Login button clicked
+ Login successful!
+ [Admin] Test Passed: TC07 - Verify User Role Filter Visible

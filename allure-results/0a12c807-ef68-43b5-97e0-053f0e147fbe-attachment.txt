@@ -1,0 +1,8 @@
+
+ [Leave Module] Starting: TC23 - Verify Leave Status Filter
+ Attempting login with: Admin
+ Username field found
+ Credentials filled
+ Login button clicked
+ Login successful!
+[Leave] Test Passed: TC23 - Verify Leave Status Filter

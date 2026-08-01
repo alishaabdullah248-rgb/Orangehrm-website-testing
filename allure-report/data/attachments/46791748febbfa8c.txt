@@ -1,0 +1,8 @@
+
+ [Dashboard Module] Starting: TC14 - Quick Launch Visible
+ Attempting login with: Admin
+ Username field found
+ Credentials filled
+ Login button clicked
+ Login successful!
+ [Dashboard] Test Passed: TC14 - Quick Launch Visible

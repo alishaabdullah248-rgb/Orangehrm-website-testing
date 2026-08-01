@@ -1,0 +1,6 @@
+🔐 Attempting login with: wronguser
+✅ Username field found
+✅ Credentials filled
+✅ Login button clicked
+✅ Invalid login - Error message displayed
+✅ [Login] Test Passed: TC30 - Invalid Login - Wrong Username

@@ -1,0 +1,1008 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: admin\admin.spec.js >> Admin Module Tests >> TC02 - Search Existing User
+- Location: tests\admin\admin.spec.js:38:5
+
+# Error details
+
+```
+Test timeout of 120000ms exceeded.
+```
+
+```
+Error: locator.fill: Test timeout of 120000ms exceeded.
+Call log:
+  - waiting for locator('xpath=(//input[@class="oxd-input oxd-input--active"])[2]').first()
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic:
+    - complementary [ref=e4]:
+      - navigation "Sidepanel" [ref=e5]:
+        - generic [ref=e6]:
+          - link "client brand banner" [ref=e7] [cursor=pointer]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=e9]
+          - text: 
+        - generic [ref=e10]:
+          - generic [ref=e11]:
+            - generic [ref=e12]:
+              - textbox "Search" [ref=e15]
+              - button "" [ref=e16] [cursor=pointer]:
+                - generic [ref=e17]: 
+            - separator [ref=e18]
+          - list [ref=e19]:
+            - listitem [ref=e20]:
+              - link "Admin" [ref=e21] [cursor=pointer]:
+                - /url: /web/index.php/admin/viewAdminModule
+                - generic [ref=e24]: Admin
+            - listitem [ref=e25]:
+              - link "PIM" [ref=e26] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewPimModule
+                - generic [ref=e40]: PIM
+            - listitem [ref=e41]:
+              - link "Leave" [ref=e42] [cursor=pointer]:
+                - /url: /web/index.php/leave/viewLeaveModule
+                - generic [ref=e45]: Leave
+            - listitem [ref=e46]:
+              - link "Time" [ref=e47] [cursor=pointer]:
+                - /url: /web/index.php/time/viewTimeModule
+                - generic [ref=e53]: Time
+            - listitem [ref=e54]:
+              - link "Recruitment" [ref=e55] [cursor=pointer]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+                - generic [ref=e61]: Recruitment
+            - listitem [ref=e62]:
+              - link "My Info" [ref=e63] [cursor=pointer]:
+                - /url: /web/index.php/pim/viewMyDetails
+                - generic [ref=e69]: My Info
+            - listitem [ref=e70]:
+              - link "Performance" [ref=e71] [cursor=pointer]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+                - generic [ref=e79]: Performance
+            - listitem [ref=e80]:
+              - link "Dashboard" [ref=e81] [cursor=pointer]:
+                - /url: /web/index.php/dashboard/index
+                - generic [ref=e84]: Dashboard
+            - listitem [ref=e85]:
+              - link "Directory" [ref=e86] [cursor=pointer]:
+                - /url: /web/index.php/directory/viewDirectory
+                - generic [ref=e89]: Directory
+            - listitem [ref=e90]:
+              - link "Maintenance" [ref=e91] [cursor=pointer]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+                - generic [ref=e95]: Maintenance
+            - listitem [ref=e96]:
+              - link "Claim" [ref=e97] [cursor=pointer]:
+                - /url: /web/index.php/claim/viewClaimModule
+                - img [ref=e100]
+                - generic [ref=e104]: Claim
+            - listitem [ref=e105]:
+              - link "Buzz" [ref=e106] [cursor=pointer]:
+                - /url: /web/index.php/buzz/viewBuzz
+                - generic [ref=e109]: Buzz
+    - banner [ref=e110]:
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - text: 
+          - generic [ref=e113]:
+            - heading "Admin" [level=6] [ref=e114]
+            - heading "/ User Management" [level=6] [ref=e115]
+        - link "Upgrade" [ref=e117]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=e118] [cursor=pointer]: Upgrade
+        - list [ref=e124]:
+          - listitem [ref=e125]:
+            - generic [ref=e126] [cursor=pointer]:
+              - img "profile picture" [ref=e127]
+              - paragraph [ref=e128]: UpdatedFirstName UpdatedLastName
+              - generic [ref=e129]: 
+      - navigation "Topbar Menu" [ref=e131]:
+        - list [ref=e132]:
+          - listitem [ref=e133] [cursor=pointer]:
+            - generic [ref=e134]:
+              - text: User Management
+              - generic [ref=e135]: 
+          - listitem [ref=e136] [cursor=pointer]:
+            - generic [ref=e137]:
+              - text: Job
+              - generic [ref=e138]: 
+          - listitem [ref=e139] [cursor=pointer]:
+            - generic [ref=e140]:
+              - text: Organization
+              - generic [ref=e141]: 
+          - listitem [ref=e142] [cursor=pointer]:
+            - generic [ref=e143]:
+              - text: Qualifications
+              - generic [ref=e144]: 
+          - listitem [ref=e145] [cursor=pointer]:
+            - link "Nationalities" [ref=e146]:
+              - /url: "#"
+          - listitem [ref=e147] [cursor=pointer]:
+            - link "Corporate Branding" [ref=e148]:
+              - /url: "#"
+          - listitem [ref=e149] [cursor=pointer]:
+            - generic [ref=e150]:
+              - text: Configuration
+              - generic [ref=e151]: 
+          - button "" [ref=e153] [cursor=pointer]:
+            - generic [ref=e154]: 
+  - generic [ref=e155]:
+    - generic [ref=e157]:
+      - generic [ref=e158]:
+        - generic [ref=e159]:
+          - heading "System Users" [level=5] [ref=e161]
+          - button "" [ref=e164] [cursor=pointer]:
+            - generic [ref=e165]: 
+        - separator [ref=e166]
+        - generic [ref=e168]:
+          - generic [ref=e170]:
+            - generic [ref=e172]:
+              - generic [ref=e174]: Username
+              - textbox [active] [ref=e176]
+            - generic [ref=e178]:
+              - generic [ref=e180]: User Role
+              - generic [ref=e183] [cursor=pointer]:
+                - generic [ref=e184]: "-- Select --"
+                - generic [ref=e186]: 
+            - generic [ref=e188]:
+              - generic [ref=e190]: Employee Name
+              - textbox "Type for hints..." [ref=e194]
+            - generic [ref=e196]:
+              - generic [ref=e198]: Status
+              - generic [ref=e201] [cursor=pointer]:
+                - generic [ref=e202]: "-- Select --"
+                - generic [ref=e204]: 
+          - separator [ref=e205]
+          - generic [ref=e206]:
+            - button "Reset" [ref=e207] [cursor=pointer]
+            - button "Search" [ref=e208] [cursor=pointer]
+      - generic [ref=e209]:
+        - button " Add" [ref=e211] [cursor=pointer]:
+          - generic [ref=e212]: 
+          - text: Add
+        - generic [ref=e213]:
+          - separator [ref=e214]
+          - generic [ref=e216]: (38) Records Found
+        - table [ref=e218]:
+          - rowgroup [ref=e219]:
+            - row " Username  User Role  Employee Name  Status  Actions" [ref=e220]:
+              - columnheader "" [ref=e221]:
+                - generic [ref=e223] [cursor=pointer]:
+                  - checkbox "" [ref=e224]
+                  - generic [ref=e226]: 
+              - columnheader "Username " [ref=e227]:
+                - text: Username
+                - generic [ref=e228]:
+                  - generic [ref=e229] [cursor=pointer]: 
+                  - text:  
+              - columnheader "User Role " [ref=e230]:
+                - text: User Role
+                - generic [ref=e231]:
+                  - generic [ref=e232] [cursor=pointer]: 
+                  - text:  
+              - columnheader "Employee Name " [ref=e233]:
+                - text: Employee Name
+                - generic [ref=e234]:
+                  - generic [ref=e235] [cursor=pointer]: 
+                  - text:  
+              - columnheader "Status " [ref=e236]:
+                - text: Status
+                - generic [ref=e237]:
+                  - generic [ref=e238] [cursor=pointer]: 
+                  - text:  
+              - columnheader "Actions" [ref=e239]
+          - rowgroup [ref=e240]:
+            - row " Admin Admin UpdatedFirstName UpdatedLastName Enabled  " [ref=e242]:
+              - cell "" [ref=e243]:
+                - generic [ref=e247]:
+                  - checkbox "" [ref=e248]
+                  - generic [ref=e250]: 
+              - cell "Admin" [ref=e251]:
+                - generic [ref=e252]: Admin
+              - cell "Admin" [ref=e253]:
+                - generic [ref=e254]: Admin
+              - cell "UpdatedFirstName UpdatedLastName" [ref=e255]:
+                - generic [ref=e256]: UpdatedFirstName UpdatedLastName
+              - cell "Enabled" [ref=e257]:
+                - generic [ref=e258]: Enabled
+              - cell " " [ref=e259]:
+                - generic [ref=e260]:
+                  - button "" [ref=e261] [cursor=pointer]:
+                    - generic [ref=e262]: 
+                  - button "" [ref=e263] [cursor=pointer]:
+                    - generic [ref=e264]: 
+            - row " Alice ESS Alice Thomson Enabled  " [ref=e266]:
+              - cell "" [ref=e267]:
+                - generic [ref=e270] [cursor=pointer]:
+                  - checkbox "" [ref=e271]
+                  - generic [ref=e273]: 
+              - cell "Alice" [ref=e274]:
+                - generic [ref=e275]: Alice
+              - cell "ESS" [ref=e276]:
+                - generic [ref=e277]: ESS
+              - cell "Alice Thomson" [ref=e278]:
+                - generic [ref=e279]: Alice Thomson
+              - cell "Enabled" [ref=e280]:
+                - generic [ref=e281]: Enabled
+              - cell " " [ref=e282]:
+                - generic [ref=e283]:
+                  - button "" [ref=e284] [cursor=pointer]:
+                    - generic [ref=e285]: 
+                  - button "" [ref=e286] [cursor=pointer]:
+                    - generic [ref=e287]: 
+            - row " emp_1782601795594 ESS Auto1782601795594 Tester Disabled  " [ref=e289]:
+              - cell "" [ref=e290]:
+                - generic [ref=e293] [cursor=pointer]:
+                  - checkbox "" [ref=e294]
+                  - generic [ref=e296]: 
+              - cell "emp_1782601795594" [ref=e297]:
+                - generic [ref=e298]: emp_1782601795594
+              - cell "ESS" [ref=e299]:
+                - generic [ref=e300]: ESS
+              - cell "Auto1782601795594 Tester" [ref=e301]:
+                - generic [ref=e302]: Auto1782601795594 Tester
+              - cell "Disabled" [ref=e303]:
+                - generic [ref=e304]: Disabled
+              - cell " " [ref=e305]:
+                - generic [ref=e306]:
+                  - button "" [ref=e307] [cursor=pointer]:
+                    - generic [ref=e308]: 
+                  - button "" [ref=e309] [cursor=pointer]:
+                    - generic [ref=e310]: 
+            - row " emp_1782601880968 ESS Auto1782601880968 Tester Enabled  " [ref=e312]:
+              - cell "" [ref=e313]:
+                - generic [ref=e316] [cursor=pointer]:
+                  - checkbox "" [ref=e317]
+                  - generic [ref=e319]: 
+              - cell "emp_1782601880968" [ref=e320]:
+                - generic [ref=e321]: emp_1782601880968
+              - cell "ESS" [ref=e322]:
+                - generic [ref=e323]: ESS
+              - cell "Auto1782601880968 Tester" [ref=e324]:
+                - generic [ref=e325]: Auto1782601880968 Tester
+              - cell "Enabled" [ref=e326]:
+                - generic [ref=e327]: Enabled
+              - cell " " [ref=e328]:
+                - generic [ref=e329]:
+                  - button "" [ref=e330] [cursor=pointer]:
+                    - generic [ref=e331]: 
+                  - button "" [ref=e332] [cursor=pointer]:
+                    - generic [ref=e333]: 
+            - row " FMLName1 ESS FName LName Enabled  " [ref=e335]:
+              - cell "" [ref=e336]:
+                - generic [ref=e339] [cursor=pointer]:
+                  - checkbox "" [ref=e340]
+                  - generic [ref=e342]: 
+              - cell "FMLName1" [ref=e343]:
+                - generic [ref=e344]: FMLName1
+              - cell "ESS" [ref=e345]:
+                - generic [ref=e346]: ESS
+              - cell "FName LName" [ref=e347]:
+                - generic [ref=e348]: FName LName
+              - cell "Enabled" [ref=e349]:
+                - generic [ref=e350]: Enabled
+              - cell " " [ref=e351]:
+                - generic [ref=e352]:
+                  - button "" [ref=e353] [cursor=pointer]:
+                    - generic [ref=e354]: 
+                  - button "" [ref=e355] [cursor=pointer]:
+                    - generic [ref=e356]: 
+            - row " Hassan21 ESS Hassan Mohamed Enabled  " [ref=e358]:
+              - cell "" [ref=e359]:
+                - generic [ref=e362] [cursor=pointer]:
+                  - checkbox "" [ref=e363]
+                  - generic [ref=e365]: 
+              - cell "Hassan21" [ref=e366]:
+                - generic [ref=e367]: Hassan21
+              - cell "ESS" [ref=e368]:
+                - generic [ref=e369]: ESS
+              - cell "Hassan Mohamed" [ref=e370]:
+                - generic [ref=e371]: Hassan Mohamed
+              - cell "Enabled" [ref=e372]:
+                - generic [ref=e373]: Enabled
+              - cell " " [ref=e374]:
+                - generic [ref=e375]:
+                  - button "" [ref=e376] [cursor=pointer]:
+                    - generic [ref=e377]: 
+                  - button "" [ref=e378] [cursor=pointer]:
+                    - generic [ref=e379]: 
+            - row " Hassan301 ESS Hassan Mohamed Enabled  " [ref=e381]:
+              - cell "" [ref=e382]:
+                - generic [ref=e385] [cursor=pointer]:
+                  - checkbox "" [ref=e386]
+                  - generic [ref=e388]: 
+              - cell "Hassan301" [ref=e389]:
+                - generic [ref=e390]: Hassan301
+              - cell "ESS" [ref=e391]:
+                - generic [ref=e392]: ESS
+              - cell "Hassan Mohamed" [ref=e393]:
+                - generic [ref=e394]: Hassan Mohamed
+              - cell "Enabled" [ref=e395]:
+                - generic [ref=e396]: Enabled
+              - cell " " [ref=e397]:
+                - generic [ref=e398]:
+                  - button "" [ref=e399] [cursor=pointer]:
+                    - generic [ref=e400]: 
+                  - button "" [ref=e401] [cursor=pointer]:
+                    - generic [ref=e402]: 
+            - row " Hassan31 ESS Hassan Mohamed Enabled  " [ref=e404]:
+              - cell "" [ref=e405]:
+                - generic [ref=e408] [cursor=pointer]:
+                  - checkbox "" [ref=e409]
+                  - generic [ref=e411]: 
+              - cell "Hassan31" [ref=e412]:
+                - generic [ref=e413]: Hassan31
+              - cell "ESS" [ref=e414]:
+                - generic [ref=e415]: ESS
+              - cell "Hassan Mohamed" [ref=e416]:
+                - generic [ref=e417]: Hassan Mohamed
+              - cell "Enabled" [ref=e418]:
+                - generic [ref=e419]: Enabled
+              - cell " " [ref=e420]:
+                - generic [ref=e421]:
+                  - button "" [ref=e422] [cursor=pointer]:
+                    - generic [ref=e423]: 
+                  - button "" [ref=e424] [cursor=pointer]:
+                    - generic [ref=e425]: 
+            - row " Hassan41 ESS Hassan Mohamed Enabled  " [ref=e427]:
+              - cell "" [ref=e428]:
+                - generic [ref=e431] [cursor=pointer]:
+                  - checkbox "" [ref=e432]
+                  - generic [ref=e434]: 
+              - cell "Hassan41" [ref=e435]:
+                - generic [ref=e436]: Hassan41
+              - cell "ESS" [ref=e437]:
+                - generic [ref=e438]: ESS
+              - cell "Hassan Mohamed" [ref=e439]:
+                - generic [ref=e440]: Hassan Mohamed
+              - cell "Enabled" [ref=e441]:
+                - generic [ref=e442]: Enabled
+              - cell " " [ref=e443]:
+                - generic [ref=e444]:
+                  - button "" [ref=e445] [cursor=pointer]:
+                    - generic [ref=e446]: 
+                  - button "" [ref=e447] [cursor=pointer]:
+                    - generic [ref=e448]: 
+            - row " janesmithwwsi38 Admin Janewwsi38 Smithi38 Enabled  " [ref=e450]:
+              - cell "" [ref=e451]:
+                - generic [ref=e454] [cursor=pointer]:
+                  - checkbox "" [ref=e455]
+                  - generic [ref=e457]: 
+              - cell "janesmithwwsi38" [ref=e458]:
+                - generic [ref=e459]: janesmithwwsi38
+              - cell "Admin" [ref=e460]:
+                - generic [ref=e461]: Admin
+              - cell "Janewwsi38 Smithi38" [ref=e462]:
+                - generic [ref=e463]: Janewwsi38 Smithi38
+              - cell "Enabled" [ref=e464]:
+                - generic [ref=e465]: Enabled
+              - cell " " [ref=e466]:
+                - generic [ref=e467]:
+                  - button "" [ref=e468] [cursor=pointer]:
+                    - generic [ref=e469]: 
+                  - button "" [ref=e470] [cursor=pointer]:
+                    - generic [ref=e471]: 
+            - row " janesmithwx2ngx Admin Janewx2ngx Smithngx Enabled  " [ref=e473]:
+              - cell "" [ref=e474]:
+                - generic [ref=e477] [cursor=pointer]:
+                  - checkbox "" [ref=e478]
+                  - generic [ref=e480]: 
+              - cell "janesmithwx2ngx" [ref=e481]:
+                - generic [ref=e482]: janesmithwx2ngx
+              - cell "Admin" [ref=e483]:
+                - generic [ref=e484]: Admin
+              - cell "Janewx2ngx Smithngx" [ref=e485]:
+                - generic [ref=e486]: Janewx2ngx Smithngx
+              - cell "Enabled" [ref=e487]:
+                - generic [ref=e488]: Enabled
+              - cell " " [ref=e489]:
+                - generic [ref=e490]:
+                  - button "" [ref=e491] [cursor=pointer]:
+                    - generic [ref=e492]: 
+                  - button "" [ref=e493] [cursor=pointer]:
+                    - generic [ref=e494]: 
+            - row " janesmithwxe95c Admin Janewxe95c Smith95c Enabled  " [ref=e496]:
+              - cell "" [ref=e497]:
+                - generic [ref=e500] [cursor=pointer]:
+                  - checkbox "" [ref=e501]
+                  - generic [ref=e503]: 
+              - cell "janesmithwxe95c" [ref=e504]:
+                - generic [ref=e505]: janesmithwxe95c
+              - cell "Admin" [ref=e506]:
+                - generic [ref=e507]: Admin
+              - cell "Janewxe95c Smith95c" [ref=e508]:
+                - generic [ref=e509]: Janewxe95c Smith95c
+              - cell "Enabled" [ref=e510]:
+                - generic [ref=e511]: Enabled
+              - cell " " [ref=e512]:
+                - generic [ref=e513]:
+                  - button "" [ref=e514] [cursor=pointer]:
+                    - generic [ref=e515]: 
+                  - button "" [ref=e516] [cursor=pointer]:
+                    - generic [ref=e517]: 
+            - row " janesmithwxjacx Admin Janewxjacx Smithacx Enabled  " [ref=e519]:
+              - cell "" [ref=e520]:
+                - generic [ref=e523] [cursor=pointer]:
+                  - checkbox "" [ref=e524]
+                  - generic [ref=e526]: 
+              - cell "janesmithwxjacx" [ref=e527]:
+                - generic [ref=e528]: janesmithwxjacx
+              - cell "Admin" [ref=e529]:
+                - generic [ref=e530]: Admin
+              - cell "Janewxjacx Smithacx" [ref=e531]:
+                - generic [ref=e532]: Janewxjacx Smithacx
+              - cell "Enabled" [ref=e533]:
+                - generic [ref=e534]: Enabled
+              - cell " " [ref=e535]:
+                - generic [ref=e536]:
+                  - button "" [ref=e537] [cursor=pointer]:
+                    - generic [ref=e538]: 
+                  - button "" [ref=e539] [cursor=pointer]:
+                    - generic [ref=e540]: 
+            - row " Jobinsam@6742 ESS Jobin Sam Enabled  " [ref=e542]:
+              - cell "" [ref=e543]:
+                - generic [ref=e546] [cursor=pointer]:
+                  - checkbox "" [ref=e547]
+                  - generic [ref=e549]: 
+              - cell "Jobinsam@6742" [ref=e550]:
+                - generic [ref=e551]: Jobinsam@6742
+              - cell "ESS" [ref=e552]:
+                - generic [ref=e553]: ESS
+              - cell "Jobin Sam" [ref=e554]:
+                - generic [ref=e555]: Jobin Sam
+              - cell "Enabled" [ref=e556]:
+                - generic [ref=e557]: Enabled
+              - cell " " [ref=e558]:
+                - generic [ref=e559]:
+                  - button "" [ref=e560] [cursor=pointer]:
+                    - generic [ref=e561]: 
+                  - button "" [ref=e562] [cursor=pointer]:
+                    - generic [ref=e563]: 
+            - row " johndoewws33x ESS Johnwws33x Doe33x Enabled  " [ref=e565]:
+              - cell "" [ref=e566]:
+                - generic [ref=e569] [cursor=pointer]:
+                  - checkbox "" [ref=e570]
+                  - generic [ref=e572]: 
+              - cell "johndoewws33x" [ref=e573]:
+                - generic [ref=e574]: johndoewws33x
+              - cell "ESS" [ref=e575]:
+                - generic [ref=e576]: ESS
+              - cell "Johnwws33x Doe33x" [ref=e577]:
+                - generic [ref=e578]: Johnwws33x Doe33x
+              - cell "Enabled" [ref=e579]:
+                - generic [ref=e580]: Enabled
+              - cell " " [ref=e581]:
+                - generic [ref=e582]:
+                  - button "" [ref=e583] [cursor=pointer]:
+                    - generic [ref=e584]: 
+                  - button "" [ref=e585] [cursor=pointer]:
+                    - generic [ref=e586]: 
+            - row " johndoewx297g ESS Johnwx297f Doe97f Enabled  " [ref=e588]:
+              - cell "" [ref=e589]:
+                - generic [ref=e592] [cursor=pointer]:
+                  - checkbox "" [ref=e593]
+                  - generic [ref=e595]: 
+              - cell "johndoewx297g" [ref=e596]:
+                - generic [ref=e597]: johndoewx297g
+              - cell "ESS" [ref=e598]:
+                - generic [ref=e599]: ESS
+              - cell "Johnwx297f Doe97f" [ref=e600]:
+                - generic [ref=e601]: Johnwx297f Doe97f
+              - cell "Enabled" [ref=e602]:
+                - generic [ref=e603]: Enabled
+              - cell " " [ref=e604]:
+                - generic [ref=e605]:
+                  - button "" [ref=e606] [cursor=pointer]:
+                    - generic [ref=e607]: 
+                  - button "" [ref=e608] [cursor=pointer]:
+                    - generic [ref=e609]: 
+            - row " johndoewxduvs ESS Johnwxduvs Doeuvs Enabled  " [ref=e611]:
+              - cell "" [ref=e612]:
+                - generic [ref=e615] [cursor=pointer]:
+                  - checkbox "" [ref=e616]
+                  - generic [ref=e618]: 
+              - cell "johndoewxduvs" [ref=e619]:
+                - generic [ref=e620]: johndoewxduvs
+              - cell "ESS" [ref=e621]:
+                - generic [ref=e622]: ESS
+              - cell "Johnwxduvs Doeuvs" [ref=e623]:
+                - generic [ref=e624]: Johnwxduvs Doeuvs
+              - cell "Enabled" [ref=e625]:
+                - generic [ref=e626]: Enabled
+              - cell " " [ref=e627]:
+                - generic [ref=e628]:
+                  - button "" [ref=e629] [cursor=pointer]:
+                    - generic [ref=e630]: 
+                  - button "" [ref=e631] [cursor=pointer]:
+                    - generic [ref=e632]: 
+            - row " johndoewxiw1s ESS Johnwxiw1r Doew1r Enabled  " [ref=e634]:
+              - cell "" [ref=e635]:
+                - generic [ref=e638] [cursor=pointer]:
+                  - checkbox "" [ref=e639]
+                  - generic [ref=e641]: 
+              - cell "johndoewxiw1s" [ref=e642]:
+                - generic [ref=e643]: johndoewxiw1s
+              - cell "ESS" [ref=e644]:
+                - generic [ref=e645]: ESS
+              - cell "Johnwxiw1r Doew1r" [ref=e646]:
+                - generic [ref=e647]: Johnwxiw1r Doew1r
+              - cell "Enabled" [ref=e648]:
+                - generic [ref=e649]: Enabled
+              - cell " " [ref=e650]:
+                - generic [ref=e651]:
+                  - button "" [ref=e652] [cursor=pointer]:
+                    - generic [ref=e653]: 
+                  - button "" [ref=e654] [cursor=pointer]:
+                    - generic [ref=e655]: 
+            - row " mandev00124 Admin Johnwwt5fy Doe5fy Enabled  " [ref=e657]:
+              - cell "" [ref=e658]:
+                - generic [ref=e661] [cursor=pointer]:
+                  - checkbox "" [ref=e662]
+                  - generic [ref=e664]: 
+              - cell "mandev00124" [ref=e665]:
+                - generic [ref=e666]: mandev00124
+              - cell "Admin" [ref=e667]:
+                - generic [ref=e668]: Admin
+              - cell "Johnwwt5fy Doe5fy" [ref=e669]:
+                - generic [ref=e670]: Johnwwt5fy Doe5fy
+              - cell "Enabled" [ref=e671]:
+                - generic [ref=e672]: Enabled
+              - cell " " [ref=e673]:
+                - generic [ref=e674]:
+                  - button "" [ref=e675] [cursor=pointer]:
+                    - generic [ref=e676]: 
+                  - button "" [ref=e677] [cursor=pointer]:
+                    - generic [ref=e678]: 
+            - row " mandev124 Admin Johnwwt5fy Doe5fy Enabled  " [ref=e680]:
+              - cell "" [ref=e681]:
+                - generic [ref=e684] [cursor=pointer]:
+                  - checkbox "" [ref=e685]
+                  - generic [ref=e687]: 
+              - cell "mandev124" [ref=e688]:
+                - generic [ref=e689]: mandev124
+              - cell "Admin" [ref=e690]:
+                - generic [ref=e691]: Admin
+              - cell "Johnwwt5fy Doe5fy" [ref=e692]:
+                - generic [ref=e693]: Johnwwt5fy Doe5fy
+              - cell "Enabled" [ref=e694]:
+                - generic [ref=e695]: Enabled
+              - cell " " [ref=e696]:
+                - generic [ref=e697]:
+                  - button "" [ref=e698] [cursor=pointer]:
+                    - generic [ref=e699]: 
+                  - button "" [ref=e700] [cursor=pointer]:
+                    - generic [ref=e701]: 
+            - row " manjum00ani1245 Admin Johnwxg0qu Doe0qu Enabled  " [ref=e703]:
+              - cell "" [ref=e704]:
+                - generic [ref=e707] [cursor=pointer]:
+                  - checkbox "" [ref=e708]
+                  - generic [ref=e710]: 
+              - cell "manjum00ani1245" [ref=e711]:
+                - generic [ref=e712]: manjum00ani1245
+              - cell "Admin" [ref=e713]:
+                - generic [ref=e714]: Admin
+              - cell "Johnwxg0qu Doe0qu" [ref=e715]:
+                - generic [ref=e716]: Johnwxg0qu Doe0qu
+              - cell "Enabled" [ref=e717]:
+                - generic [ref=e718]: Enabled
+              - cell " " [ref=e719]:
+                - generic [ref=e720]:
+                  - button "" [ref=e721] [cursor=pointer]:
+                    - generic [ref=e722]: 
+                  - button "" [ref=e723] [cursor=pointer]:
+                    - generic [ref=e724]: 
+            - row " manjumani123 Admin Johnwxg0qu Doe0qu Enabled  " [ref=e726]:
+              - cell "" [ref=e727]:
+                - generic [ref=e730] [cursor=pointer]:
+                  - checkbox "" [ref=e731]
+                  - generic [ref=e733]: 
+              - cell "manjumani123" [ref=e734]:
+                - generic [ref=e735]: manjumani123
+              - cell "Admin" [ref=e736]:
+                - generic [ref=e737]: Admin
+              - cell "Johnwxg0qu Doe0qu" [ref=e738]:
+                - generic [ref=e739]: Johnwxg0qu Doe0qu
+              - cell "Enabled" [ref=e740]:
+                - generic [ref=e741]: Enabled
+              - cell " " [ref=e742]:
+                - generic [ref=e743]:
+                  - button "" [ref=e744] [cursor=pointer]:
+                    - generic [ref=e745]: 
+                  - button "" [ref=e746] [cursor=pointer]:
+                    - generic [ref=e747]: 
+            - row " manjumani1245 Admin Johnwxg0qu Doe0qu Enabled  " [ref=e749]:
+              - cell "" [ref=e750]:
+                - generic [ref=e753] [cursor=pointer]:
+                  - checkbox "" [ref=e754]
+                  - generic [ref=e756]: 
+              - cell "manjumani1245" [ref=e757]:
+                - generic [ref=e758]: manjumani1245
+              - cell "Admin" [ref=e759]:
+                - generic [ref=e760]: Admin
+              - cell "Johnwxg0qu Doe0qu" [ref=e761]:
+                - generic [ref=e762]: Johnwxg0qu Doe0qu
+              - cell "Enabled" [ref=e763]:
+                - generic [ref=e764]: Enabled
+              - cell " " [ref=e765]:
+                - generic [ref=e766]:
+                  - button "" [ref=e767] [cursor=pointer]:
+                    - generic [ref=e768]: 
+                  - button "" [ref=e769] [cursor=pointer]:
+                    - generic [ref=e770]: 
+            - row " OMNIA Admin Ranga Akunuri Enabled  " [ref=e772]:
+              - cell "" [ref=e773]:
+                - generic [ref=e776] [cursor=pointer]:
+                  - checkbox "" [ref=e777]
+                  - generic [ref=e779]: 
+              - cell "OMNIA" [ref=e780]:
+                - generic [ref=e781]: OMNIA
+              - cell "Admin" [ref=e782]:
+                - generic [ref=e783]: Admin
+              - cell "Ranga Akunuri" [ref=e784]:
+                - generic [ref=e785]: Ranga Akunuri
+              - cell "Enabled" [ref=e786]:
+                - generic [ref=e787]: Enabled
+              - cell " " [ref=e788]:
+                - generic [ref=e789]:
+                  - button "" [ref=e790] [cursor=pointer]:
+                    - generic [ref=e791]: 
+                  - button "" [ref=e792] [cursor=pointer]:
+                    - generic [ref=e793]: 
+            - row " Rudzani@123 ESS Peter Anderson Enabled  " [ref=e795]:
+              - cell "" [ref=e796]:
+                - generic [ref=e799] [cursor=pointer]:
+                  - checkbox "" [ref=e800]
+                  - generic [ref=e802]: 
+              - cell "Rudzani@123" [ref=e803]:
+                - generic [ref=e804]: Rudzani@123
+              - cell "ESS" [ref=e805]:
+                - generic [ref=e806]: ESS
+              - cell "Peter Anderson" [ref=e807]:
+                - generic [ref=e808]: Peter Anderson
+              - cell "Enabled" [ref=e809]:
+                - generic [ref=e810]: Enabled
+              - cell " " [ref=e811]:
+                - generic [ref=e812]:
+                  - button "" [ref=e813] [cursor=pointer]:
+                    - generic [ref=e814]: 
+                  - button "" [ref=e815] [cursor=pointer]:
+                    - generic [ref=e816]: 
+            - row " ssssss Admin Thomas Benny Enabled  " [ref=e818]:
+              - cell "" [ref=e819]:
+                - generic [ref=e822] [cursor=pointer]:
+                  - checkbox "" [ref=e823]
+                  - generic [ref=e825]: 
+              - cell "ssssss" [ref=e826]:
+                - generic [ref=e827]: ssssss
+              - cell "Admin" [ref=e828]:
+                - generic [ref=e829]: Admin
+              - cell "Thomas Benny" [ref=e830]:
+                - generic [ref=e831]: Thomas Benny
+              - cell "Enabled" [ref=e832]:
+                - generic [ref=e833]: Enabled
+              - cell " " [ref=e834]:
+                - generic [ref=e835]:
+                  - button "" [ref=e836] [cursor=pointer]:
+                    - generic [ref=e837]: 
+                  - button "" [ref=e838] [cursor=pointer]:
+                    - generic [ref=e839]: 
+            - row " user_1 Admin Ranga Akunuri Enabled  " [ref=e841]:
+              - cell "" [ref=e842]:
+                - generic [ref=e845] [cursor=pointer]:
+                  - checkbox "" [ref=e846]
+                  - generic [ref=e848]: 
+              - cell "user_1" [ref=e849]:
+                - generic [ref=e850]: user_1
+              - cell "Admin" [ref=e851]:
+                - generic [ref=e852]: Admin
+              - cell "Ranga Akunuri" [ref=e853]:
+                - generic [ref=e854]: Ranga Akunuri
+              - cell "Enabled" [ref=e855]:
+                - generic [ref=e856]: Enabled
+              - cell " " [ref=e857]:
+                - generic [ref=e858]:
+                  - button "" [ref=e859] [cursor=pointer]:
+                    - generic [ref=e860]: 
+                  - button "" [ref=e861] [cursor=pointer]:
+                    - generic [ref=e862]: 
+            - row " user_10 Admin Ranga Akunuri Enabled  " [ref=e864]:
+              - cell "" [ref=e865]:
+                - generic [ref=e868] [cursor=pointer]:
+                  - checkbox "" [ref=e869]
+                  - generic [ref=e871]: 
+              - cell "user_10" [ref=e872]:
+                - generic [ref=e873]: user_10
+              - cell "Admin" [ref=e874]:
+                - generic [ref=e875]: Admin
+              - cell "Ranga Akunuri" [ref=e876]:
+                - generic [ref=e877]: Ranga Akunuri
+              - cell "Enabled" [ref=e878]:
+                - generic [ref=e879]: Enabled
+              - cell " " [ref=e880]:
+                - generic [ref=e881]:
+                  - button "" [ref=e882] [cursor=pointer]:
+                    - generic [ref=e883]: 
+                  - button "" [ref=e884] [cursor=pointer]:
+                    - generic [ref=e885]: 
+            - row " user_11 ESS Ranga Akunuri Enabled  " [ref=e887]:
+              - cell "" [ref=e888]:
+                - generic [ref=e891] [cursor=pointer]:
+                  - checkbox "" [ref=e892]
+                  - generic [ref=e894]: 
+              - cell "user_11" [ref=e895]:
+                - generic [ref=e896]: user_11
+              - cell "ESS" [ref=e897]:
+                - generic [ref=e898]: ESS
+              - cell "Ranga Akunuri" [ref=e899]:
+                - generic [ref=e900]: Ranga Akunuri
+              - cell "Enabled" [ref=e901]:
+                - generic [ref=e902]: Enabled
+              - cell " " [ref=e903]:
+                - generic [ref=e904]:
+                  - button "" [ref=e905] [cursor=pointer]:
+                    - generic [ref=e906]: 
+                  - button "" [ref=e907] [cursor=pointer]:
+                    - generic [ref=e908]: 
+            - row " user_12 ESS Ranga Akunuri Enabled  " [ref=e910]:
+              - cell "" [ref=e911]:
+                - generic [ref=e914] [cursor=pointer]:
+                  - checkbox "" [ref=e915]
+                  - generic [ref=e917]: 
+              - cell "user_12" [ref=e918]:
+                - generic [ref=e919]: user_12
+              - cell "ESS" [ref=e920]:
+                - generic [ref=e921]: ESS
+              - cell "Ranga Akunuri" [ref=e922]:
+                - generic [ref=e923]: Ranga Akunuri
+              - cell "Enabled" [ref=e924]:
+                - generic [ref=e925]: Enabled
+              - cell " " [ref=e926]:
+                - generic [ref=e927]:
+                  - button "" [ref=e928] [cursor=pointer]:
+                    - generic [ref=e929]: 
+                  - button "" [ref=e930] [cursor=pointer]:
+                    - generic [ref=e931]: 
+            - row " user_2 Admin Ranga Akunuri Enabled  " [ref=e933]:
+              - cell "" [ref=e934]:
+                - generic [ref=e937] [cursor=pointer]:
+                  - checkbox "" [ref=e938]
+                  - generic [ref=e940]: 
+              - cell "user_2" [ref=e941]:
+                - generic [ref=e942]: user_2
+              - cell "Admin" [ref=e943]:
+                - generic [ref=e944]: Admin
+              - cell "Ranga Akunuri" [ref=e945]:
+                - generic [ref=e946]: Ranga Akunuri
+              - cell "Enabled" [ref=e947]:
+                - generic [ref=e948]: Enabled
+              - cell " " [ref=e949]:
+                - generic [ref=e950]:
+                  - button "" [ref=e951] [cursor=pointer]:
+                    - generic [ref=e952]: 
+                  - button "" [ref=e953] [cursor=pointer]:
+                    - generic [ref=e954]: 
+            - row " user_3 ESS Ranga Akunuri Enabled  " [ref=e956]:
+              - cell "" [ref=e957]:
+                - generic [ref=e960] [cursor=pointer]:
+                  - checkbox "" [ref=e961]
+                  - generic [ref=e963]: 
+              - cell "user_3" [ref=e964]:
+                - generic [ref=e965]: user_3
+              - cell "ESS" [ref=e966]:
+                - generic [ref=e967]: ESS
+              - cell "Ranga Akunuri" [ref=e968]:
+                - generic [ref=e969]: Ranga Akunuri
+              - cell "Enabled" [ref=e970]:
+                - generic [ref=e971]: Enabled
+              - cell " " [ref=e972]:
+                - generic [ref=e973]:
+                  - button "" [ref=e974] [cursor=pointer]:
+                    - generic [ref=e975]: 
+                  - button "" [ref=e976] [cursor=pointer]:
+                    - generic [ref=e977]: 
+            - row " user_4 Admin Ranga Akunuri Enabled  " [ref=e979]:
+              - cell "" [ref=e980]:
+                - generic [ref=e983] [cursor=pointer]:
+                  - checkbox "" [ref=e984]
+                  - generic [ref=e986]: 
+              - cell "user_4" [ref=e987]:
+                - generic [ref=e988]: user_4
+              - cell "Admin" [ref=e989]:
+                - generic [ref=e990]: Admin
+              - cell "Ranga Akunuri" [ref=e991]:
+                - generic [ref=e992]: Ranga Akunuri
+              - cell "Enabled" [ref=e993]:
+                - generic [ref=e994]: Enabled
+              - cell " " [ref=e995]:
+                - generic [ref=e996]:
+                  - button "" [ref=e997] [cursor=pointer]:
+                    - generic [ref=e998]: 
+                  - button "" [ref=e999] [cursor=pointer]:
+                    - generic [ref=e1000]: 
+            - row " user_5 Admin Ranga Akunuri Enabled  " [ref=e1002]:
+              - cell "" [ref=e1003]:
+                - generic [ref=e1006] [cursor=pointer]:
+                  - checkbox "" [ref=e1007]
+                  - generic [ref=e1009]: 
+              - cell "user_5" [ref=e1010]:
+                - generic [ref=e1011]: user_5
+              - cell "Admin" [ref=e1012]:
+                - generic [ref=e1013]: Admin
+              - cell "Ranga Akunuri" [ref=e1014]:
+                - generic [ref=e1015]: Ranga Akunuri
+              - cell "Enabled" [ref=e1016]:
+                - generic [ref=e1017]: Enabled
+              - cell " " [ref=e1018]:
+                - generic [ref=e1019]:
+                  - button "" [ref=e1020] [cursor=pointer]:
+                    - generic [ref=e1021]: 
+                  - button "" [ref=e1022] [cursor=pointer]:
+                    - generic [ref=e1023]: 
+            - row " user_6 ESS Ranga Akunuri Enabled  " [ref=e1025]:
+              - cell "" [ref=e1026]:
+                - generic [ref=e1029] [cursor=pointer]:
+                  - checkbox "" [ref=e1030]
+                  - generic [ref=e1032]: 
+              - cell "user_6" [ref=e1033]:
+                - generic [ref=e1034]: user_6
+              - cell "ESS" [ref=e1035]:
+                - generic [ref=e1036]: ESS
+              - cell "Ranga Akunuri" [ref=e1037]:
+                - generic [ref=e1038]: Ranga Akunuri
+              - cell "Enabled" [ref=e1039]:
+                - generic [ref=e1040]: Enabled
+              - cell " " [ref=e1041]:
+                - generic [ref=e1042]:
+                  - button "" [ref=e1043] [cursor=pointer]:
+                    - generic [ref=e1044]: 
+                  - button "" [ref=e1045] [cursor=pointer]:
+                    - generic [ref=e1046]: 
+            - row " user_7 Admin Ranga Akunuri Enabled  " [ref=e1048]:
+              - cell "" [ref=e1049]:
+                - generic [ref=e1052] [cursor=pointer]:
+                  - checkbox "" [ref=e1053]
+                  - generic [ref=e1055]: 
+              - cell "user_7" [ref=e1056]:
+                - generic [ref=e1057]: user_7
+              - cell "Admin" [ref=e1058]:
+                - generic [ref=e1059]: Admin
+              - cell "Ranga Akunuri" [ref=e1060]:
+                - generic [ref=e1061]: Ranga Akunuri
+              - cell "Enabled" [ref=e1062]:
+                - generic [ref=e1063]: Enabled
+              - cell " " [ref=e1064]:
+                - generic [ref=e1065]:
+                  - button "" [ref=e1066] [cursor=pointer]:
+                    - generic [ref=e1067]: 
+                  - button "" [ref=e1068] [cursor=pointer]:
+                    - generic [ref=e1069]: 
+            - row " user_8 ESS Ranga Akunuri Enabled  " [ref=e1071]:
+              - cell "" [ref=e1072]:
+                - generic [ref=e1075] [cursor=pointer]:
+                  - checkbox "" [ref=e1076]
+                  - generic [ref=e1078]: 
+              - cell "user_8" [ref=e1079]:
+                - generic [ref=e1080]: user_8
+              - cell "ESS" [ref=e1081]:
+                - generic [ref=e1082]: ESS
+              - cell "Ranga Akunuri" [ref=e1083]:
+                - generic [ref=e1084]: Ranga Akunuri
+              - cell "Enabled" [ref=e1085]:
+                - generic [ref=e1086]: Enabled
+              - cell " " [ref=e1087]:
+                - generic [ref=e1088]:
+                  - button "" [ref=e1089] [cursor=pointer]:
+                    - generic [ref=e1090]: 
+                  - button "" [ref=e1091] [cursor=pointer]:
+                    - generic [ref=e1092]: 
+            - row " user_9 ESS Ranga Akunuri Enabled  " [ref=e1094]:
+              - cell "" [ref=e1095]:
+                - generic [ref=e1098] [cursor=pointer]:
+                  - checkbox "" [ref=e1099]
+                  - generic [ref=e1101]: 
+              - cell "user_9" [ref=e1102]:
+                - generic [ref=e1103]: user_9
+              - cell "ESS" [ref=e1104]:
+                - generic [ref=e1105]: ESS
+              - cell "Ranga Akunuri" [ref=e1106]:
+                - generic [ref=e1107]: Ranga Akunuri
+              - cell "Enabled" [ref=e1108]:
+                - generic [ref=e1109]: Enabled
+              - cell " " [ref=e1110]:
+                - generic [ref=e1111]:
+                  - button "" [ref=e1112] [cursor=pointer]:
+                    - generic [ref=e1113]: 
+                  - button "" [ref=e1114] [cursor=pointer]:
+                    - generic [ref=e1115]: 
+    - generic [ref=e1117]:
+      - paragraph [ref=e1118]: OrangeHRM OS 5.8
+      - paragraph [ref=e1119]:
+        - text: © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=e1120] [cursor=pointer]:
+          - /url: http://www.orangehrm.com
+        - text: . All rights reserved.
+```
+
+# Test source
+
+```ts
+  1  | class BasePage {
+  2  |     constructor(page) {
+  3  |         this.page = page;
+  4  |         this.timeout = 30000;
+  5  |     }
+  6  | 
+  7  |     async click(locator) {
+  8  |         try {
+  9  |             const element = this.page.locator(locator).first();
+  10 |             await element.waitFor({
+  11 |                 state: 'visible',
+  12 |                 timeout: this.timeout
+  13 |             });
+  14 |             await element.click();
+  15 |         } catch (error) {
+  16 |             console.error(` Failed to click: ${locator}`);
+  17 |             console.error(`   Error: ${error.message}`);
+  18 |             throw error;
+  19 |         }
+  20 |     }
+  21 | 
+  22 |     async fill(locator, value) {
+  23 |         try {
+  24 |             const element = this.page.locator(locator).first();
+  25 |             await element.waitFor({
+  26 |                 state: 'visible',
+  27 |                 timeout: this.timeout
+  28 |             });
+  29 |             await element.clear();
+> 30 |             await element.fill(value);
+     |                           ^ Error: locator.fill: Test timeout of 120000ms exceeded.
+  31 |         } catch (error) {
+  32 |             console.error(` Failed to fill: ${locator} with value: ${value}`);
+  33 |             console.error(`   Error: ${error.message}`);
+  34 |             throw error;
+  35 |         }
+  36 |     }
+  37 | 
+  38 |     async wait(locator) {
+  39 |         try {
+  40 |             await this.page.locator(locator).first().waitFor({
+  41 |                 state: 'visible',
+  42 |                 timeout: this.timeout
+  43 |             });
+  44 |         } catch (error) {
+  45 |             console.error(` Failed to wait for: ${locator}`);
+  46 |             console.error(`   Error: ${error.message}`);
+  47 |             throw error;
+  48 |         }
+  49 |     }
+  50 | 
+  51 |     // Add this new method for debugging
+  52 |     async getText(locator) {
+  53 |         try {
+  54 |             const element = this.page.locator(locator).first();
+  55 |             await element.waitFor({
+  56 |                 state: 'visible',
+  57 |                 timeout: this.timeout
+  58 |             });
+  59 |             return await element.textContent();
+  60 |         } catch (error) {
+  61 |             console.error(` Failed to get text from: ${locator}`);
+  62 |             return '';
+  63 |         }
+  64 |     }
+  65 | }
+  66 | 
+  67 | module.exports = BasePage;
+```

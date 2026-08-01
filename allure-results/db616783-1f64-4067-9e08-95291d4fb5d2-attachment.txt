@@ -1,0 +1,7 @@
+
+📋 [Admin Module] Starting: TC01 - Open Admin Page
+🔐 Attempting login with: Admin
+✅ Username field found
+✅ Credentials filled
+✅ Login button clicked
+❌ [Admin] Test Failed: TC01 - Open Admin Page

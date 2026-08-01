@@ -1,0 +1,4 @@
+Failed to take element screenshot: locator.waitFor: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator('a[href*="assignLeave"]').first() to be visible
+

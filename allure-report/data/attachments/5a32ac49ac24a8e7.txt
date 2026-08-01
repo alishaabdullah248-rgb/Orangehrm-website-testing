@@ -1,0 +1,8 @@
+
+ [Leave Module] Starting: TC20 - Leave List Tab Visible
+ Attempting login with: Admin
+ Username field found
+ Credentials filled
+ Login button clicked
+ Login successful!
+[Leave] Test Passed: TC20 - Leave List Tab Visible

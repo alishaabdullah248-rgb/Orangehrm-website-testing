@@ -1,0 +1,8 @@
+
+ [Navigation Module] Starting: TC37 - Navigation To Time
+ Attempting login with: Admin
+ Username field found
+ Credentials filled
+ Login button clicked
+ Login successful!
+ [Navigation] Test Passed: TC37 - Navigation To Time

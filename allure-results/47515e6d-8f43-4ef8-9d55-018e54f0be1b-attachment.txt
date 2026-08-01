@@ -1,0 +1,8 @@
+ Attempting login with: Admin
+ Username field found
+ Credentials filled
+ Login button clicked
+ Login successful!
+ Force logging out...
+ Force logout successful
+ [Login] Test Passed: TC32 - Logout Functionality

@@ -1,0 +1,8 @@
+
+ [PIM Module] Starting: TC41 - Open PIM Page
+ Attempting login with: Admin
+ Username field found
+ Credentials filled
+ Login button clicked
+ Login successful!
+ [PIM] Test Passed: TC41 - Open PIM Page

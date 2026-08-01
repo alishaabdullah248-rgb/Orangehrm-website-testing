@@ -1,0 +1,8 @@
+
+ [PIM Module] Starting: TC45 - Search Employee by Name
+ Attempting login with: Admin
+ Username field found
+ Credentials filled
+ Login button clicked
+ Login successful!
+ [PIM] Test Failed: TC45 - Search Employee by Name

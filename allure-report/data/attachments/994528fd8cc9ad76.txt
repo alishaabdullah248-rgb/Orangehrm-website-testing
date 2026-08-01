@@ -1,0 +1,8 @@
+
+ [Dashboard Module] Starting: TC17 - Dashboard Refresh
+ Attempting login with: Admin
+ Username field found
+ Credentials filled
+ Login button clicked
+ Login successful!
+ [Dashboard] Test Passed: TC17 - Dashboard Refresh
