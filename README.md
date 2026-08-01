@@ -222,4 +222,4 @@ Aspiring Software Quality Assurance Engineer (Manual + Automation Testing)
 GitHub: https://github.com/alishaabdullah248-rgb
 
 
-LinkedIn: https://linkedin.com/in/www.linkedin.com/in/alishaabdullah
+LinkedIn: https://linkedin.com/in/alishaabdullah
